@@ -171,6 +171,13 @@ Actively used as a personal developer tool and a public web app. Audio/video sup
 
 [MIT](LICENSE). The project started from the Nuxt UI starter template, whose copyright notice is preserved in the license file.
 
+## More projects
+
+- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
+- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
+- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
+- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+
 ## Author
 
 Built by **Saif Almajd**, full-stack and AI engineer. GitHub: [@Syf-Almjd](https://github.com/Syf-Almjd). [Sponsor on GitHub](https://github.com/sponsors/Syf-Almjd).
