@@ -2,18 +2,6 @@
 
 **Convert PDFs, Word, Excel, PowerPoint, EPUB, HTML, images and ZIP archives into clean, compact Markdown, entirely in your browser, to cut the noise you paste into LLM prompts.**
 
-[![Live app](https://img.shields.io/badge/live-markdownify.qzz.io-00dc82)](https://markdownify.qzz.io/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/Syf-Almjd/MarkDownify)](https://github.com/Syf-Almjd/MarkDownify/commits/main)
-[![Stars](https://img.shields.io/github/stars/Syf-Almjd/MarkDownify?style=flat)](https://github.com/Syf-Almjd/MarkDownify/stargazers)
-[![Nuxt 4](https://img.shields.io/badge/Nuxt-4-00dc82?logo=nuxtdotjs&logoColor=white)](https://nuxt.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Node 22](https://img.shields.io/badge/node-22-339933?logo=nodedotjs&logoColor=white)](.nvmrc)
-
-<p align="center">
-  <img src="public/og-image.png" alt="MarkDownify: DOCX, PDF, XLSX and PPTX files flowing into one Markdown document" width="360">
-</p>
-
 **Try it:** https://markdownify.qzz.io/
 
 ## What it does
@@ -171,12 +159,11 @@ Actively used as a personal developer tool and a public web app. Audio/video sup
 
 [MIT](LICENSE). The project started from the Nuxt UI starter template, whose copyright notice is preserved in the license file.
 
-## More projects
+## Other things I've built
 
-- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
-- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
-- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
-- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+- [Ravel](https://github.com/Syf-Almjd/Ravel), checks LLM prompts and answers
+- [fde-agent-kit](https://github.com/Syf-Almjd/fde-agent-kit), evals and failure rehearsal for agents
+- [webhook-relay](https://github.com/Syf-Almjd/webhook-relay), SSRF-safe webhook delivery, Spring Boot
 
 ## Author
 
